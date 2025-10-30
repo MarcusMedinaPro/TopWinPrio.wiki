@@ -1,0 +1,13 @@
+# Usage Guide
+
+TopWinPrio runs quietly in the background and adjusts CPU priority of the active window.
+
+## Tray Menu
+- **Enable Auto-start** — start automatically after login.
+- **Show Notifications** — display a brief toast when switching priorities.
+- **Exit** — close the application.
+
+## How It Works
+When a window gains focus, TopWinPrio uses Win32 API calls:
+```csharp
+SetPriorityClass(processHandle, HIGH_PRIORITY_CLASS);
